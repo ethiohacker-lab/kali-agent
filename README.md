@@ -28,7 +28,14 @@ python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 ```
+configure with you ai api key
+use the link below to create API key
+https://aistudio.google.com/
 
+in terminal
+
+export GEMINI_API_KEY="your api key"
+then enter
 ## Usage
 
 ```bash
